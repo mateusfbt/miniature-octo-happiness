@@ -1,1 +1,2 @@
 Treino de comandos básicos do GIT
+Mudei o conteúdo do arquivo
